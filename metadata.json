@@ -1,0 +1,6 @@
+{
+  "name": "공강메이트 (Gonggang Mate)",
+  "description": "인하공업전문대학 재학생을 위한 공강·팀플 매칭 및 스터디 루틴 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
